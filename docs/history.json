@@ -1,30 +1,4 @@
 {
-  "2026-11-21": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603335?source=rss",
-      "title": "安保3文書素案に原子力潜水艦保有の検討着手を明記"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603336?source=rss",
-      "title": "日本でのサウジ原油備蓄量を3倍に拡大することで合意"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261118.html",
-      "title": "金融庁が銀行法施行規則や自己資本比率規制の改正案を公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003381/",
-      "title": "デジタル庁の政府共通システムでファイル漏えいの可能性"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-20/crowdstrike-is-in-talks-to-buy-cybersecurity-firm-zscaler",
-      "title": "米クラウドストライクが同業ゼットスケーラー買収へ協議"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "title": "トランプ氏が米企業の海外AIデータセンター建設禁止を示唆"
-    }
-  ],
   "2026-11-22": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6603469?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "title": "米S&P、エヌビディアの格下げを検討へ"
+    }
+  ],
+  "2026-11-29": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604325?source=rss",
+      "title": "防衛費「５年で６０兆円弱」案に米側が難色示す"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
+      "title": "銚子のサバ加工業者で倒産相次ぐ　計６社に"
+    },
+    {
+      "link": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
+      "title": "金融庁、無登録で金融商品取引を行う業者名を更新"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604215?source=rss",
+      "title": "マイナアプリ旧版に脆弱性　最新版への更新呼びかけ"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
+      "title": "インド中銀、金急落受け金担保ローンの監視を強化"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "title": "米オープンＡＩ、営業秘密盗用巡り米アップルを反訴"
     }
   ]
 }
