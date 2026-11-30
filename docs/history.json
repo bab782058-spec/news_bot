@@ -1,30 +1,4 @@
 {
-  "2026-11-23": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603582?source=rss",
-      "title": "米軍普天間飛行場の負担軽減会議が開催へ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603504?source=rss",
-      "title": "就職氷河期世代の正社員率は改善も格差残る"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603509?source=rss",
-      "title": "地方銀行の再編を巡り各地でくすぶる火種"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6603588?source=rss",
-      "title": "タワーレコードで約１１００万件の情報流出"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-22/s-korea-rolls-out-phased-measures-to-stabilize-volatile-markets",
-      "title": "韓国金融当局が株式市場安定化へ段階的措置"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "title": "ＡＩと数学者が「リーマン予想」の解決を主張"
-    }
-  ],
   "2026-11-24": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6603632?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "title": "スペースXがイラン軍によるスターリンク利用を否定"
+    }
+  ],
+  "2026-12-01": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
+      "title": "自民党が高齢者の定義見直しに向け議論開始"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604608?source=rss",
+      "title": "ハウス食品が壱番屋の株式を710億円で譲渡"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
+      "title": "大手2行が住宅ローンの変動金利を引き上げ"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news072.html",
+      "title": "JRグループが磁気きっぷを二次元コードに移行"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+      "title": "米株式市場が好調な年末商戦を受け大幅反発"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "title": "アマゾンがAI搭載のオフィスツール群を公開"
     }
   ]
 }
