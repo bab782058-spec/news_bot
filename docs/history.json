@@ -1,30 +1,4 @@
 {
-  "2026-11-27": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604071?source=rss",
-      "title": "政府、ガソリン補助金の継続方針を決定"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604108?source=rss",
-      "title": "持ち帰り残業巡り労災認める判決"
-    },
-    {
-      "link": "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html",
-      "title": "金融安定理事会、重要銀行リストを公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2611/26/2000003480/",
-      "title": "ＫＤＤＩ、米Ｘとデータ利活用で包括契約"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-edges-lower-as-us-inflation-data-fuels-bets-for-rate-hikes",
-      "title": "金価格、米利上げ観測で１５カ月ぶり安値水準"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "title": "エヌビディア、東南アジア向け出荷を一時停止"
-    }
-  ],
   "2026-11-28": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6604188?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "title": "米Cognition、評価額780億ドルに急上昇"
+    }
+  ],
+  "2026-12-05": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+      "title": "中低所得者向け支援、最大10万円給付で政府調整"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
+      "title": "ルネサス、シャープ亀山第2工場の買収へ協議"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "title": "楽天証券、顧客情報漏えいで被害補償を検討へ"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "title": "豪エアトランク、日本に3兆円投じデータセンター新設"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "11月の米雇用者数が6000人減、予想外のマイナス"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "title": "トランプ米大統領、エヌビディアCEOへの議会調査を支持"
     }
   ]
 }
