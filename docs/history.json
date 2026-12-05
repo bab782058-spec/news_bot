@@ -1,30 +1,4 @@
 {
-  "2026-11-28": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604188?source=rss",
-      "title": "自民、第3子以降の出産に1000万円給付案"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604136?source=rss",
-      "title": "JTなど、英たばこ大手の買収を検討か"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/singi/20261125.html",
-      "title": "金融庁、移行金融の環境整備へ検討会開催"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2611/27/2000003521/",
-      "title": "京セラ、AI需要拡大で5年に9000億円投資へ"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-      "title": "中国当局が異例の市場支援表明、株価急伸"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "title": "米S&P、エヌビディアの格下げを検討へ"
-    }
-  ],
   "2026-11-29": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6604325?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
       "title": "トランプ米大統領、エヌビディアCEOへの議会調査を支持"
+    }
+  ],
+  "2026-12-06": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+      "title": "出産の基本単価を50万円台半ばで検討 厚労省"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+      "title": "ホンダ新社長に49歳の四竈執行役が昇格へ"
+    },
+    {
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
+      "title": "金融庁、新興企業向け融資の考え方案を公表"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
+      "title": "スパコン「富岳」への不正アクセスで理研が謝罪"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "title": "米株式市場、日曜から24時間の夜間取引開始へ"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "TSMC、米アリゾナ半導体工場に15兆円追加投資"
     }
   ]
 }
