@@ -1,30 +1,4 @@
 {
-  "2026-11-29": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604325?source=rss",
-      "title": "防衛費「５年で６０兆円弱」案に米側が難色示す"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
-      "title": "銚子のサバ加工業者で倒産相次ぐ　計６社に"
-    },
-    {
-      "link": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
-      "title": "金融庁、無登録で金融商品取引を行う業者名を更新"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604215?source=rss",
-      "title": "マイナアプリ旧版に脆弱性　最新版への更新呼びかけ"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "title": "インド中銀、金急落受け金担保ローンの監視を強化"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "title": "米オープンＡＩ、営業秘密盗用巡り米アップルを反訴"
-    }
-  ],
   "2026-11-30": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "title": "TSMC、米アリゾナ半導体工場に15兆円追加投資"
+    }
+  ],
+  "2026-12-07": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
+      "title": "国会で消費減税法案の採決へ与野党が大詰めの攻防"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
+      "title": "居酒屋の倒産が過去最多ペース、原材料高や人手不足が直撃"
+    },
+    {
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
+      "title": "金融庁、監査法人と公認会計士に対する懲戒処分等を公表"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "title": "109シネマズで会員情報約170万件漏洩か、全劇場休館"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+      "title": "豪州中銀、世界で最も急進的な利上げサイクルの休止へ"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "title": "主要テック企業、英国王との会合でAI開発10原則に合意"
     }
   ]
 }
