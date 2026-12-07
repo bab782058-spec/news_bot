@@ -1,30 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
-      "title": "政府が国内通信の監視強化へ検討本格化"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
-      "title": "TOTOが半導体関連ビジネスで急成長"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/singi/20261204.html",
-      "title": "金融庁が成長企業への資金供給で作業部会開催"
-    },
-    {
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
-      "title": "電通がGemini活用人材3000人の育成を開始"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
-      "title": "米債券市場はFRBの利上げ動向占う雇用統計に注目"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "title": "スペースXがイラン軍によるスターリンク利用を否定"
-    }
-  ],
   "2026-12-01": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "title": "主要テック企業、英国王との会合でAI開発10原則に合意"
+    }
+  ],
+  "2026-12-08": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
+      "title": "2027年度の防衛費、10兆円超で政府調整"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "title": "万博EVバス販売のEVMJ社が破産へ"
+    },
+    {
+      "link": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
+      "title": "金融庁、バーゼル委の技術的改訂文書を公表"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news073.html",
+      "title": "LINE、トーク内でAIが回答する新機能"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "title": "金価格が反落、米金利見通しの見極めで"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "title": "米AI大手2社、暗号の弱点を米当局に報告"
     }
   ]
 }
