@@ -1,30 +1,4 @@
 {
-  "2026-12-02": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604729?source=rss",
-      "title": "小沢一郎氏、新党結成の是非を月内に判断へ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604687?source=rss",
-      "title": "食品スーパーの約3割が赤字転落の見通し"
-    },
-    {
-      "link": "https://www.fsa.go.jp/policy/pjlamc/vc/vcrhs-2.html",
-      "title": "金融庁、VC向け行動指針の改訂版を公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news055.html",
-      "title": "LINE、相手リストから消える新機能を提供"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
-      "title": "円相場が一時1ドル160円台に、介入警戒感"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "title": "米エヌビディアCEO、議会で対中輸出を弁護"
-    }
-  ],
   "2026-12-03": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
       "title": "英政府、16歳未満のSNS利用を5月禁止へ"
+    }
+  ],
+  "2026-12-10": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+      "title": "非核三原則で緊急時の核持ち込み容認へ"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
+      "title": "太平洋クロマグロの漁獲枠拡大で合意"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+      "title": "三井住友信託銀、契約社員の5年要件撤廃へ"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+      "title": "国民民主党にサイバー攻撃、情報漏洩の恐れ"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
+      "title": "米FRBが0.25％利上げ、追加引き締め示唆"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "title": "豪SNS規制違反でTikTokに初の罰金"
     }
   ]
 }
