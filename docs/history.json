@@ -1,30 +1,4 @@
 {
-  "2026-12-04": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
-      "title": "政府、在留資格「高度専門職」の厳格化へ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-      "title": "日銀、追加利上げで1.5%にする公算"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/202612kenei.html",
-      "title": "金融庁、あいち銀行への信託兼営認可を発表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news061.html",
-      "title": "KDDI、全国でドローン遠隔提供サービス開始"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
-      "title": "円相場、日米当局の緊密な連携方針で小動き"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "title": "米Cognition、評価額780億ドルに急上昇"
-    }
-  ],
   "2026-12-05": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "title": "米エヌビディアCEO、年俸1ドルに削減"
+    }
+  ],
+  "2026-12-12": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
+      "title": "国会会期を23日まで延長、衆院本会議で議決"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
+      "title": "イタリア産生ハム、日本への輸入再開で合意へ"
+    },
+    {
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+      "title": "金融庁、破綻金融機関の処理措置に関する報告公表"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "title": "日立とSakana AIが協業、国産AIの産業適用へ"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "title": "原油価格が8月以来の安値、中東の緊張緩和期待で"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "title": "チャンギ空港へのサイバー攻撃で170万人分流出"
     }
   ]
 }
