@@ -1,30 +1,4 @@
 {
-  "2026-12-07": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
-      "title": "国会で消費減税法案の採決へ与野党が大詰めの攻防"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-      "title": "居酒屋の倒産が過去最多ペース、原材料高や人手不足が直撃"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
-      "title": "金融庁、監査法人と公認会計士に対する懲戒処分等を公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
-      "title": "109シネマズで会員情報約170万件漏洩か、全劇場休館"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-      "title": "豪州中銀、世界で最も急進的な利上げサイクルの休止へ"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "title": "主要テック企業、英国王との会合でAI開発10原則に合意"
-    }
-  ],
   "2026-12-08": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "title": "米オープンＡＩ、１１月売上目標未達で急減速か"
+    }
+  ],
+  "2026-12-15": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+      "title": "消費減税法案が参院で可決・成立"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
+      "title": "「賃上げ促進税制」の廃止は見送りへ"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
+      "title": "金融庁、タマホームに報告徴求命令"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html",
+      "title": "ヨドバシ、顧客メアド1043万件流出"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+      "title": "米株は反落、重要指標や企業決算を警戒"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "米パープレキシティ、評価額350億ドル"
     }
   ]
 }
