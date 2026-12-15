@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Suicaなどの改札処理、サーバ移行で進化へ</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--sub:#666;--card:#f1f4f8;--accent:#2d3e50;--link:#3d5f94}
+@media (prefers-color-scheme:dark){:root{--bg:#14181d;--fg:#e8eaed;--sub:#9aa3ad;--card:#1f262e;--accent:#2d3e50;--link:#8fb0e0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+header{background:var(--accent);color:#fff;padding:14px 20px;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:1.35rem;line-height:1.5;margin:0 0 8px}
+h2{font-size:1.1rem;line-height:1.5;margin:1.8em 0 .6em;padding-left:.6em;border-left:4px solid var(--link)}
+.meta{color:var(--sub);font-size:.85rem;margin-bottom:20px}
+.tag{display:inline-block;color:#fff;font-size:.75rem;font-weight:700;border-radius:999px;padding:0 .8em;margin-right:.6em;line-height:1.7}
+.lead{background:var(--card);border-radius:10px;padding:14px 16px;margin:0 0 24px;font-weight:600}
+p{margin:0 0 1.1em;font-size:1.02rem}
+.note{color:var(--sub);font-size:.85rem;border:1px dashed var(--sub);border-radius:8px;padding:8px 12px;margin:0 0 20px}
+.src{margin-top:32px;padding-top:16px;border-top:1px solid var(--card);font-size:.85rem;color:var(--sub)}
+.src p{font-size:.85rem;margin:0 0 .6em}
+a{color:var(--link)}
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{padding:14px 0;border-bottom:1px solid var(--card)}
+ul.list .t{font-weight:700}
+ul.list .o{color:var(--sub);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>🌍 Today&#x27;s 7 Topics</header>
+<main>
+<h1>Suicaなどの改札処理、サーバ移行で進化へ</h1>
+<div class="meta"><span class="tag" style="background:#8E6C88">日本IT</span>ITmedia ・ 2026年12月16日(水)</div>
+<div class="lead">関東の鉄道36事業者は改札の運賃計算処理をサーバへ移行し、通信障害時でも入場を維持し翌日自動精算する新システムを発表した。</div>
+
+<h2>サーバ処理への移行と「新しい改札システム」の概要</h2>
+<p>関東ICカード相互利用協議会は2026年12月15日、これまで改札機や精算機などの端末側で行っていた運賃計算をはじめとする各種処理をサーバ側へと移行させる共通基盤「新しい改札システム」の導入を発表した。システムの導入完了予定日は2027年3月13日とされており、SuicaおよびPASMOのサービスエリア全域において一斉に導入が進められる計画となっている。2027年3月にはSuicaとPASMOの相互利用サービス開始から20周年という大きな節目を迎えることから、参加する鉄道事業者36社がこれからの時代に対応する交通サービスを支えるための基盤として刷新を図る。</p>
+<p>従来の改札システムにおいては、駅に設置された改札機や精算機そのものがカード情報の読み書きや複雑な運賃計算処理を直接実行する仕組みとなっていた。これに対して今回の新システムでは、これらの処理機能をネットワーク通信で接続されたICカード相互利用センター側のサーバへと集約する。利用者がICカードやスマートフォンを改札機にかざすと、改札機がカード内の情報を読み取り、そのデータをサーバへリクエストとして送信する。そして、サーバ側から戻ってきた処理結果のレスポンスを受け取ってカード側へ書き込み処理を行うという流れになる。このように内部の処理構造はサーバ集約型へと大きく変化するものの、改札機における利用者のタッチ操作や使い勝手そのものは従来と変わらない仕様が維持される。</p>
+<p>今回の新システム導入の対象となるのは、JR東日本や東京メトロをはじめとするSuica鉄道事業者9事業者と、PASMO協議会に加盟する鉄道事業者27事業者の合計36事業者である。一方で、バスや路面電車での利用や、Suica・PASMO以外の交通系ICカードエリアでの利用、さらに電子マネー機能を用いた買い物での決済などは今回の移行の対象外となっている。</p>
+<h2>サーバ移行の背景と20周年を迎える交通系ICの発展</h2>
+<p>処理をサーバへ移行させる背景には、将来的な人口減少や利用者の移動形態の多様化に対応し、より柔軟なサービスを提供していくことへの社会的な要請がある。さらに、生活全般においてIC化が進展し、キャッシュレス決済の手段が多様化していることも要因として挙げられる。近年ではQRコード決済の普及が進んでいるほか、時間帯別運賃の設定など柔軟な運賃計算や各種の割引施策への対応が求められるようになっており、参入する鉄道事業者が共通して活用できる基盤の整備が不可欠な状況となっていた。</p>
+<p>関東ICカード相互利用協議会は、これからの20年を見据え、交通系ICサービスのさらなる利便性向上を目指して本システムを導入すると説明している。機能をサーバ側へ集約させることによって、今後のサービス拡充や運賃制度などの変更に対しても柔軟に対応できるようになり、利用者の利便性向上と鉄道事業者側の運用効率化を同時に実現させたい意向である。</p>
+<p>2007年にSuicaとPASMOの相互利用が開始されてからの20年間において、交通系ICサービスは大きな変化を遂げてきた。当初の通勤や通学における定期券や乗車券という枠組みから、モバイルSuicaやモバイルPASMOの登場によるモバイルシフトを経て、電子マネーや各種の認証機能といった日常生活の多様な場面へと利用領域を拡大してきた歴史がある。今回の改札システムの刷新は、これまでの20年の歩みを経て、その先の20年に向けた新たな土台作りとしての性格を持っている。</p>
+<h2>通信障害発生時における「タッチ＆ゴー」の維持と機能制限</h2>
+<p>新システムはオンライン通信を介したサーバ処理を基本とする仕組みであるため、サーバの障害やネットワーク通信の障害が発生した場合には、一時的にオンライン処理が行えなくなる状況も想定される。しかしながら、関東ICカード相互利用協議会は、通信障害などの際にも利用者は通常通りタッチ＆ゴーでスムーズに利用できると説明している。</p>
+<p>万が一、一時的にオンライン処理ができない障害が発生した場合であっても、すべての交通系ICカードにおいて改札機を通過する入出場の動作そのものは可能である。これにより、障害時であっても改札機前での人の滞留を防ぎ、通常の通行を維持することができる。</p>
+<p>ただし、オンライン処理が停止している間は、すべての交通系ICカードにおいて一部の機能に制限が加わることになる。具体的には、改札機のディスプレイ画面へのカード残額の表示や、定期券情報および精算額の画面表示が行われなくなる。これに加えて、改札機におけるオートチャージ機能などの一部サービスについても一時的に利用できなくなる制限が適用される。</p>
+<h2>Suica・PASMOの「後日精算」の仕組みと他社カードの対応</h2>
+<p>通信障害などによって未精算となった運賃の取り扱いについては、利用しているカードの種別によって対応方法が大きく分かれている。SuicaおよびPASMO（スマートフォンなどで利用するモバイル版を含む）を利用している場合には「後日精算」という新たな仕組みが適用される。これは利用者の利用履歴を基にして、原則として翌日以降に改札機へ入場するタイミングで未精算分の運賃を自動的に精算する仕組みである。</p>
+<p>後日精算が導入されることにより、障害発生時に未精算となった場合でも、利用者が駅の窓口へわざわざ立ち寄って係員に精算を依頼する必要がなくなる。自動精算された運賃の金額は、翌日以降の入場時に改札機の画面上に表示されるようになっている。また、入場時にカードの残額が不足していた場合であっても、改札の入場処理そのものが優先され、不足分は次回の入場時に精算される仕組みとなっている。さらに、後日精算が実行された後には、駅に設置されている機器端末などを用いて利用履歴を確認したり、領収書を発行したりすることも可能とされている。</p>
+<p>これに対して、SuicaやPASMO以外の全国相互利用交通系ICカード（各モバイル版を含む）を利用していた場合は、この自動的な後日精算の対象外となる。オンライン処理ができなかった全国相互利用ICカードは、次回利用時にそのまま改札機にタッチして通過することができなくなる。そのため、利用者はSuica・PASMOエリア内の駅窓口に出向き、駅係員に前回の利用状況を確認してもらった上で精算手続きを済ませる必要がある。</p>
+<div class="src">
+<p>原文: <a href="https://www.itmedia.co.jp/mobile/articles/2612/15/news086.html" rel="noopener noreferrer" target="_blank">ITmedia</a>(外部サイト・原文の言語で表示されます)</p>
+<p>この解説はGeminiが原文をもとに日本語で要約・再構成したものです。正確な内容は原文でご確認ください。</p>
+<p><a href="index.html">← 今日のニュースに戻る</a></p>
+</div>
+</main>
+</body>
+</html>
