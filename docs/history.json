@@ -1,30 +1,4 @@
 {
-  "2026-12-09": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
-      "title": "扶養家族数に応じ医療保険料の引き上げを検討"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-      "title": "物価高倒産が初の年間1000件突破、民間調査"
-    },
-    {
-      "link": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
-      "title": "政府成長戦略の原案、半導体に15兆円投資へ"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "title": "テスラとスペースＸの大型合併交渉が破談"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "title": "英政府、16歳未満のSNS利用を5月禁止へ"
-    }
-  ],
   "2026-12-10": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "title": "米エヌビディア、中国向けAI半導体の出荷停止"
+    }
+  ],
+  "2026-12-17": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
+      "title": "首相と習氏が対話 「台湾」発言後初"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
+      "title": "韓国からの訪日客が初の年間1000万人超"
+    },
+    {
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
+      "title": "金融庁が保険制度見直しのWG報告書を公表"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
+      "title": "トレンドマイクロで情報漏えい 脆弱性悪用"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+      "title": "米株大幅上昇 AI投資心理の改善でハイテク主導"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "title": "米複数州がAI大手各社を「極めて危険」と提訴"
     }
   ]
 }
