@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ＣＴＣのクラウドで認証情報漏洩、サービス停止</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--sub:#666;--card:#f1f4f8;--accent:#2d3e50;--link:#3d5f94}
+@media (prefers-color-scheme:dark){:root{--bg:#14181d;--fg:#e8eaed;--sub:#9aa3ad;--card:#1f262e;--accent:#2d3e50;--link:#8fb0e0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+header{background:var(--accent);color:#fff;padding:14px 20px;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:1.35rem;line-height:1.5;margin:0 0 8px}
+h2{font-size:1.1rem;line-height:1.5;margin:1.8em 0 .6em;padding-left:.6em;border-left:4px solid var(--link)}
+.meta{color:var(--sub);font-size:.85rem;margin-bottom:20px}
+.tag{display:inline-block;color:#fff;font-size:.75rem;font-weight:700;border-radius:999px;padding:0 .8em;margin-right:.6em;line-height:1.7}
+.lead{background:var(--card);border-radius:10px;padding:14px 16px;margin:0 0 24px;font-weight:600}
+p{margin:0 0 1.1em;font-size:1.02rem}
+.note{color:var(--sub);font-size:.85rem;border:1px dashed var(--sub);border-radius:8px;padding:8px 12px;margin:0 0 20px}
+.src{margin-top:32px;padding-top:16px;border-top:1px solid var(--card);font-size:.85rem;color:var(--sub)}
+.src p{font-size:.85rem;margin:0 0 .6em}
+a{color:var(--link)}
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{padding:14px 0;border-bottom:1px solid var(--card)}
+ul.list .t{font-weight:700}
+ul.list .o{color:var(--sub);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>🌍 Today&#x27;s 7 Topics</header>
+<main>
+<h1>ＣＴＣのクラウドで認証情報漏洩、サービス停止</h1>
+<div class="meta"><span class="tag" style="background:#8E6C88">日本IT</span>ITmedia ・ 2026年12月18日(金)</div>
+<div class="lead">伊藤忠テクノソリューションズのクラウドで認証情報が漏洩し、顧客システムへの侵入試行が判明したためサービスを停止しました。</div>
+
+<h2>クラウドサービス「StageCrew」における不正アクセスと認証情報漏えいの概要</h2>
+<p>伊藤忠テクノソリューションズ（CTC）は、同社が提供するクラウドサービス「StageCrew」が外部からの不正アクセスを受け、サービス内で保管されていた認証情報の一部が外部に漏えいしたことを明らかにしました。この事態について、伊藤忠テクノソリューションズは12月16日に公式の発表を行っています。</p>
+<p>今回不正アクセスの被害を受けたStageCrewは、システムの稼働状況を人工知能（AI）によって分析するクラウドサービスです。伊藤忠テクノソリューションズの発表によると、単にStageCrewのシステム環境に対する不正アクセスと情報漏えいが発生しただけでなく、攻撃の発信元となったIPアドレスと同一のIPアドレスから、同サービスを契約している企業の別のシステムに対しても侵入を試みるアクセスが行われていたことが確認されています。</p>
+<h2>不正アクセス発生からサービス全面停止までの時系列と対応</h2>
+<p>本件における一連の事象は、12月12日未明から始まっていました。伊藤忠テクノソリューションズの説明によれば、最初の不正アクセスが発生したのは12月12日の午前4時ごろのことでした。さらに同日の正午から午後2時半ごろにかけての時間帯には、攻撃元と同一のIPアドレスを経由して、StageCrewの契約企業が保有する別のシステムに対するアクセスの試行が確認されています。</p>
+<p>伊藤忠テクノソリューションズ側がシステム上の異常を検知したのは、同日12月12日の午後3時ごろでした。異常を把握するきっかけとなったのは、StageCrewのAIサービス基盤において出力されたアラートでした。アラートを検知した同社は、直ちにStageCrewのAIサービスおよびウェブサービスを停止した上で、原因の究明に向けた調査に着手しました。その調査の過程で不正アクセスが行われていた事実が確認されたため、同社は不正に関与した不審なアカウントの無効化措置を実施しました。</p>
+<p>その後、調査が進められる中で、12月14日の午後6時ごろになってStageCrewが保管していた認証情報が外部へ漏えいした可能性があることが判明しました。これを受けて伊藤忠テクノソリューションズは、被害がこれ以上に拡大することを防ぐための緊急対応として、StageCrewのサービス全体を完全に停止する措置をとりました。そして翌日となる12月15日の午前11時ごろ、保管されていた認証情報の漏えいが事実であったことが正式に確認されました。</p>
+<h2>契約企業の別システムへの侵入試行と想定される被害の対象範囲</h2>
+<p>今回のインシデントにおいて特に警戒されている点の一つが、攻撃元と同じIPアドレスから契約企業の別システムに対する侵入の試みが行われていたという事実です。StageCrew内部の認証情報が漏えいしたことと連動するように、同一の接続元から顧客側の他システムへの接触が図られていた形跡が確認されています。</p>
+<p>また、漏えいによる影響が懸念される範囲は、現在進行形でStageCrewを利用している現行の契約企業だけにとどまりません。伊藤忠テクノソリューションズの説明によると、過去にStageCrewを利用していた企業や、導入前のトライアルなどで試用を行っていた顧客の情報に関しても、漏えいの対象に含まれている可能性があるとされています。</p>
+<p>一方で、伊藤忠テクノソリューションズ自身のシステム環境への影響について同社は、公式発表を行った12月16日時点において、問題が起きたStageCrew以外の自社サービスや社内システムに対する影響は確認されていないと説明しています。</p>
+<h2>伊藤忠テクノソリューションズによる原因調査と顧客への対応状況</h2>
+<p>伊藤忠テクノソリューションズは現在、どのような手口や脆弱性を突いてシステム内部への侵入が行われたのかという侵入経路の特定をはじめ、実際に外部へ流出した情報の具体的な種類、ならびに流出が及んでいる正確な範囲の割り出しを急いでいます。これらに加えて、攻撃元からのアクセス試行を受けた顧客側のシステムにおいて具体的にどのような影響が生じているかについても詳細な調査を進めています。</p>
+<p>並行して、情報漏えいや不正アクセスの影響を受ける可能性がある顧客企業に対しては、伊藤忠テクノソリューションズから個別に連絡を行う対応を進めています。その連絡の中で同社は、対象となる顧客に対して、利用している認証情報を速やかに変更すること、ならびに顧客自身のシステム環境において外部からの不審なアクセスや侵入の形跡がなかったかどうかを確認することを強く要請しています。</p>
+<div class="src">
+<p>原文: <a href="https://www.itmedia.co.jp/news/article/2612/17/2000004154/" rel="noopener noreferrer" target="_blank">ITmedia</a>(外部サイト・原文の言語で表示されます)</p>
+<p>この解説はGeminiが原文をもとに日本語で要約・再構成したものです。正確な内容は原文でご確認ください。</p>
+<p><a href="index.html">← 今日のニュースに戻る</a></p>
+</div>
+</main>
+</body>
+</html>

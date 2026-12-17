@@ -1,30 +1,4 @@
 {
-  "2026-12-10": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
-      "title": "非核三原則で緊急時の核持ち込み容認へ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
-      "title": "太平洋クロマグロの漁獲枠拡大で合意"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
-      "title": "三井住友信託銀、契約社員の5年要件撤廃へ"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
-      "title": "国民民主党にサイバー攻撃、情報漏洩の恐れ"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
-      "title": "米FRBが0.25％利上げ、追加引き締め示唆"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "title": "豪SNS規制違反でTikTokに初の罰金"
-    }
-  ],
   "2026-12-11": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "title": "米複数州がAI大手各社を「極めて危険」と提訴"
+    }
+  ],
+  "2026-12-18": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
+      "title": "給付付き税額控除、国が３分の２負担で与野党合意"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
+      "title": "明治、来年２月から菓子など約１００品目を値上げ"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
+      "title": "個人金融資産が過去最高の２５２２兆円、株高背景"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "title": "ＣＴＣのクラウドで認証情報漏洩、サービス停止"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "title": "英中銀が政策金利を４％に据え置き、来年利上げも"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "title": "ＥＵ、中毒性機能をめぐりＴｉｋＴｏｋに巨額制裁金"
     }
   ]
 }
