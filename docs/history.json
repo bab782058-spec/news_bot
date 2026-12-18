@@ -1,30 +1,4 @@
 {
-  "2026-12-11": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
-      "title": "安保関連費、5年総額80兆円超へ調整"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
-      "title": "国家公務員ボーナス平均78万円"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
-      "title": "スルガ銀行の不正融資問題、全面解決へ"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html",
-      "title": "スマホ値引き上限4.4万円が見直しへ"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
-      "title": "米株急落、AI懸念と追加利上げ警戒で"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "title": "米エヌビディアCEO、年俸1ドルに削減"
-    }
-  ],
   "2026-12-12": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "title": "ＥＵ、中毒性機能をめぐりＴｉｋＴｏｋに巨額制裁金"
+    }
+  ],
+  "2026-12-19": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
+      "title": "政府、新たな安保3文書を閣議決定"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
+      "title": "カバヤ食品が全商品の出荷を停止"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+      "title": "国内銀行で預金金利の引き上げ相次ぐ"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "title": "JPRS、証明書の一斉失効を一部延期"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "暗号資産の盗難被害、過去最悪の90億ドル超"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "title": "OpenAI、ChatGPTに動画対話機能追加"
     }
   ]
 }
