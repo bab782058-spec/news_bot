@@ -1,30 +1,4 @@
 {
-  "2026-12-12": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
-      "title": "国会会期を23日まで延長、衆院本会議で議決"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
-      "title": "イタリア産生ハム、日本への輸入再開で合意へ"
-    },
-    {
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-      "title": "金融庁、破綻金融機関の処理措置に関する報告公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-      "title": "日立とSakana AIが協業、国産AIの産業適用へ"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "title": "原油価格が8月以来の安値、中東の緊張緩和期待で"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "title": "チャンギ空港へのサイバー攻撃で170万人分流出"
-    }
-  ],
   "2026-12-13": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6605991?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "title": "OpenAI、ChatGPTに動画対話機能追加"
+    }
+  ],
+  "2026-12-20": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
+      "title": "27年度の防衛省予算案、全容が判明"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
+      "title": "冷蔵庫部品で基準値超過、最大2230万台"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "title": "日銀が利上げ決定、住宅購入者に広がる動揺"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "title": "ノジマ、最大1848万件の会員情報漏洩"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "title": "AI債務急増、ヘッジファンドの存在感拡大"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "title": "米MSとアマゾン、AI協定に参加表明"
     }
   ]
 }
