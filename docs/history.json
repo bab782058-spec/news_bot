@@ -1,30 +1,4 @@
 {
-  "2026-12-17": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
-      "title": "首相と習氏が対話 「台湾」発言後初"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
-      "title": "韓国からの訪日客が初の年間1000万人超"
-    },
-    {
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
-      "title": "金融庁が保険制度見直しのWG報告書を公表"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
-      "title": "トレンドマイクロで情報漏えい 脆弱性悪用"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-      "title": "米株大幅上昇 AI投資心理の改善でハイテク主導"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "title": "米複数州がAI大手各社を「極めて危険」と提訴"
-    }
-  ],
   "2026-12-18": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "title": "テスラ、自動運転車「サイバーキャブ」初納車"
+    }
+  ],
+  "2026-12-25": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
+      "title": "高齢者医療の３割負担、結論を先送り"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+      "title": "ホンダ、日産に資本提携含め打診"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
+      "title": "ゆうちょ銀と信金、ＡＴＭ提携へ"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html",
+      "title": "ドコモ通信障害で総務省が行政指導"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "title": "英タバコ大手、約６兆円で非公開化へ"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "title": "オランダ、メタ製スマートグラス販売禁止"
     }
   ]
 }
