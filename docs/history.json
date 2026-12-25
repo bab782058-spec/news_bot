@@ -1,30 +1,4 @@
 {
-  "2026-12-18": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
-      "title": "給付付き税額控除、国が３分の２負担で与野党合意"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
-      "title": "明治、来年２月から菓子など約１００品目を値上げ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
-      "title": "個人金融資産が過去最高の２５２２兆円、株高背景"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
-      "title": "ＣＴＣのクラウドで認証情報漏洩、サービス停止"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "title": "英中銀が政策金利を４％に据え置き、来年利上げも"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "title": "ＥＵ、中毒性機能をめぐりＴｉｋＴｏｋに巨額制裁金"
-    }
-  ],
   "2026-12-19": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "title": "オランダ、メタ製スマートグラス販売禁止"
+    }
+  ],
+  "2026-12-26": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607586?source=rss",
+      "title": "自由党が新たに発足　幹事長に小沢一郎氏が就任"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+      "title": "大手企業の冬ボーナス、平均104万9千円で高水準"
+    },
+    {
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
+      "title": "金融庁、大手金融機関への追加資本規制の基準を変更"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+      "title": "マイナポータル関連に不正アクセス、30万人分流出か"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "title": "中国人民銀行、利回り急低下で国債市場のリスクに警告"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "アルトマン氏、ＡＩ能力を規制する米連邦機関の新設を提案"
     }
   ]
 }
