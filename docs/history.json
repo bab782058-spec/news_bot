@@ -1,30 +1,4 @@
 {
-  "2026-12-19": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
-      "title": "政府、新たな安保3文書を閣議決定"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
-      "title": "カバヤ食品が全商品の出荷を停止"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
-      "title": "国内銀行で預金金利の引き上げ相次ぐ"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
-      "title": "JPRS、証明書の一斉失効を一部延期"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "暗号資産の盗難被害、過去最悪の90億ドル超"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "title": "OpenAI、ChatGPTに動画対話機能追加"
-    }
-  ],
   "2026-12-20": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "title": "アルトマン氏、ＡＩ能力を規制する米連邦機関の新設を提案"
+    }
+  ],
+  "2026-12-27": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
+      "title": "外国人の重要土地取得、都心に集中"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
+      "title": "短期養殖マグロ、飲食店向け供給が拡大"
+    },
+    {
+      "link": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "title": "金融庁、店頭FXの決済リスク管理規制へ"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607557?source=rss",
+      "title": "経産省、サカナAIに最大220億円支援へ"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "title": "ロシア産LNG、EU禁輸直前に駆け込み輸送"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "スペースX、ウクライナ向け通信速度を制限"
     }
   ]
 }
