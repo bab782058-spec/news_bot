@@ -1,30 +1,4 @@
 {
-  "2026-12-20": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
-      "title": "27年度の防衛省予算案、全容が判明"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
-      "title": "冷蔵庫部品で基準値超過、最大2230万台"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
-      "title": "日銀が利上げ決定、住宅購入者に広がる動揺"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
-      "title": "ノジマ、最大1848万件の会員情報漏洩"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-      "title": "AI債務急増、ヘッジファンドの存在感拡大"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "title": "米MSとアマゾン、AI協定に参加表明"
-    }
-  ],
   "2026-12-21": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6606983?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "title": "スペースX、ウクライナ向け通信速度を制限"
+    }
+  ],
+  "2026-12-28": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+      "title": "日本維新の会、不同意性交罪の法改正に向け見直し着手"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
+      "title": "国内観光客の「京都離れ」に変化、混雑緩和へ分散進む"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+      "title": "三井住友ＦＧ、インド大手銀行の買収検討が明らかに"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/28/news044.html",
+      "title": "ラピダス、エヌビディアと組み次世代半導体製造を加速"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "title": "中国証券業団体、株式市場安定へ中銀との協調策を提言"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "米グーグル、暗号保護のためＡＩに安全対策ガードレール"
     }
   ]
 }
