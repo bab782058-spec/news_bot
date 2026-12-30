@@ -1,30 +1,4 @@
 {
-  "2026-12-23": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
-      "title": "生活扶助基準額を11.1%引き上げへ"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
-      "title": "ソニーグループ、本社ビルの売却を決定"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
-      "title": "野村不動産、所得隠し指摘で追徴課税"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news094.html",
-      "title": "全地上波のネット同時配信、2040年目標"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-      "title": "米S&P、エヌビディアの格付けを引き下げ"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "title": "米FTC、安全対策虚偽でロブロックス提訴"
-    }
-  ],
   "2026-12-24": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "title": "中国小鵬汽車、人型ロボ事業が自動車超えへ"
+    }
+  ],
+  "2026-12-31": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
+      "title": "維新の与党入り1年、次の一手を模索"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
+      "title": "国内の「逆輸入車」販売が過去最多に"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
+      "title": "東京株式市場、年末終値は6万1060円"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
+      "title": "GMOへのサイバー攻撃、北朝鮮系が関与か"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+      "title": "米FRB議事録、全高官が追加利上げ支持"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "title": "米スナップ、子供の安全訴訟で巨額和解へ"
     }
   ]
 }
