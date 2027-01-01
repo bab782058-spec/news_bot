@@ -1,30 +1,4 @@
 {
-  "2026-12-25": [
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
-      "title": "高齢者医療の３割負担、結論を先送り"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
-      "title": "ホンダ、日産に資本提携含め打診"
-    },
-    {
-      "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
-      "title": "ゆうちょ銀と信金、ＡＴＭ提携へ"
-    },
-    {
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html",
-      "title": "ドコモ通信障害で総務省が行政指導"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "title": "英タバコ大手、約６兆円で非公開化へ"
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "title": "オランダ、メタ製スマートグラス販売禁止"
-    }
-  ],
   "2026-12-26": [
     {
       "link": "https://news.yahoo.co.jp/pickup/6607586?source=rss",
@@ -205,6 +179,32 @@
     {
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "title": "米グーグル、最先端AIのソースコード流出を発表"
+    }
+  ],
+  "2027-01-02": [
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608486?source=rss",
+      "title": "公立高の教員を5年で6000人増員へ、文科省方針"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+      "title": "郵便料金の再値上げを検討、はがき120円に引き上げへ"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+      "title": "新「こどもNISA」始動、年間投資枠60万円で拡充"
+    },
+    {
+      "link": "https://news.yahoo.co.jp/pickup/6608451?source=rss",
+      "title": "2026年の個人情報漏洩、件数が前年の23倍に急増"
+    },
+    {
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+      "title": "中国恒大の主要本土法人が破産宣告、解体手続き加速へ"
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "title": "豪スーパー大手へのサイバー攻撃、損失が約1000億円に"
     }
   ]
 }
